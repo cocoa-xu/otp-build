@@ -18,7 +18,7 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
   </tr>
   <tr>
     <td><b>OS</b></td><td><b>ABI</b></td><td><b>Arch \ OTP →</b></td>
-    <td>29.0-29.0.2</td>
+    <td>29.0-29.2</td>
   </tr>
 </thead>
 <tbody>
@@ -124,7 +124,7 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
   </tr>
   <tr>
     <td><b>OS</b></td><td><b>ABI</b></td><td><b>Arch \ OTP →</b></td>
-    <td>28.0-28.5.0.2</td>
+    <td>28.0-28.5.0.10</td>
   </tr>
 </thead>
 <tbody>
@@ -228,17 +228,11 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td></td><td></td><td><b>NIF Version →</b></td>
     <td>2.17</td>
     <td>2.17</td>
-    <td>2.17</td>
-    <td>2.17</td>
-    <td>2.17</td>
   </tr>
   <tr>
     <td><b>OS</b></td><td><b>ABI</b></td><td><b>Arch \ OTP →</b></td>
-    <td>27.0</td>
-    <td>27.0.1-27.1</td>
-    <td>27.1.1</td>
-    <td>27.1.2</td>
-    <td>27.3-27.3.4.13</td>
+    <td>27.0-27.1.2</td>
+    <td>27.1.3-27.3.4.21</td>
   </tr>
 </thead>
 <tbody>
@@ -248,15 +242,9 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>x86_64</td>
     <td>✓</td>
     <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
   </tr>
   <tr>
     <td>i686</td>
-    <td>✓<sup>1</sup></td>
-    <td>✓<sup>1</sup></td>
-    <td>✓<sup>1</sup></td>
     <td>✓<sup>1</sup></td>
     <td>✓<sup>1</sup></td>
   </tr>
@@ -264,15 +252,9 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>aarch64</td>
     <td>✓</td>
     <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
   </tr>
   <tr>
     <td>armv7l</td>
-    <td></td>
-    <td></td>
-    <td>✓<sup>1</sup></td>
     <td>✓<sup>1</sup></td>
     <td>✓<sup>1</sup></td>
   </tr>
@@ -280,23 +262,14 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>riscv64</td>
     <td>✓</td>
     <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
   </tr>
   <tr>
     <td>ppc64le</td>
     <td>✓</td>
     <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
   </tr>
   <tr>
     <td>s390x</td>
-    <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
     <td>✓</td>
     <td>✓</td>
   </tr>
@@ -305,15 +278,9 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>x86_64</td>
     <td>✓</td>
     <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
   </tr>
   <tr>
     <td>i386</td>
-    <td>✓<sup>1</sup></td>
-    <td>✓<sup>1</sup></td>
-    <td>✓<sup>1</sup></td>
     <td>✓<sup>1</sup></td>
     <td>✓<sup>1</sup></td>
   </tr>
@@ -321,15 +288,9 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>aarch64</td>
     <td>✓</td>
     <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
   </tr>
   <tr>
     <td>riscv64</td>
-    <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
     <td>✓</td>
     <td>✓</td>
   </tr>
@@ -337,15 +298,9 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>ppc64le</td>
     <td>✓</td>
     <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
   </tr>
   <tr>
     <td>s390x</td>
-    <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
     <td>✓</td>
     <td>✓</td>
   </tr>
@@ -355,16 +310,10 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>arm64</td>
     <td>✓</td>
     <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
   </tr>
   <tr>
     <td>darwin</td>
     <td>x86_64</td>
-    <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
     <td>✓</td>
     <td>✓</td>
   </tr>
@@ -374,16 +323,10 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>x86_64</td>
     <td>✓</td>
     <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
   </tr>
   <tr>
     <td>14</td>
     <td>x86_64</td>
-    <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
     <td>✓</td>
     <td></td>
   </tr>
@@ -393,17 +336,11 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>x86_64</td>
     <td>✓</td>
     <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
-    <td>✓</td>
   </tr>
   <tr>
     <td rowspan="1">OpenBSD</td>
     <td>7</td>
     <td>x86_64</td>
-    <td>✓</td>
-    <td></td>
-    <td></td>
     <td>✓</td>
     <td>✓</td>
   </tr>
@@ -417,10 +354,12 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
   <tr>
     <td></td><td></td><td><b>NIF Version →</b></td>
     <td>2.16</td>
+    <td>2.16</td>
   </tr>
   <tr>
     <td><b>OS</b></td><td><b>ABI</b></td><td><b>Arch \ OTP →</b></td>
     <td>26.0-26.2.5.4</td>
+    <td>26.2.5.5-26.2.5.21</td>
   </tr>
 </thead>
 <tbody>
@@ -429,54 +368,67 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td rowspan="7">gnu</td>
     <td>x86_64</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>i686</td>
+    <td>✓</td>
     <td>✓</td>
   </tr>
   <tr>
     <td>aarch64</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>armv7l</td>
+    <td>✓</td>
     <td>✓</td>
   </tr>
   <tr>
     <td>riscv64</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>ppc64le</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>s390x</td>
+    <td>✓</td>
     <td>✓</td>
   </tr>
   <tr>
     <td rowspan="6">musl</td>
     <td>x86_64</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>i386</td>
+    <td>✓</td>
     <td>✓</td>
   </tr>
   <tr>
     <td>aarch64</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>riscv64</td>
+    <td>✓</td>
     <td>✓</td>
   </tr>
   <tr>
     <td>ppc64le</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>s390x</td>
+    <td>✓</td>
     <td>✓</td>
   </tr>
   <tr>
@@ -484,10 +436,12 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>darwin</td>
     <td>arm64</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>darwin</td>
     <td>x86_64</td>
+    <td>✓</td>
     <td>✓</td>
   </tr>
   <tr>
@@ -495,22 +449,26 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>13</td>
     <td>x86_64</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>14</td>
     <td>x86_64</td>
     <td>✓</td>
+    <td></td>
   </tr>
   <tr>
     <td rowspan="1">NetBSD</td>
     <td>9</td>
     <td>x86_64</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td rowspan="1">OpenBSD</td>
     <td>7</td>
     <td>x86_64</td>
+    <td>✓</td>
     <td>✓</td>
   </tr>
 </tbody>
@@ -523,10 +481,12 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
   <tr>
     <td></td><td></td><td><b>NIF Version →</b></td>
     <td>2.16</td>
+    <td>2.16</td>
   </tr>
   <tr>
     <td><b>OS</b></td><td><b>ABI</b></td><td><b>Arch \ OTP →</b></td>
     <td>25.0-25.3.2.14</td>
+    <td>25.3.2.15-25.3.2.21</td>
   </tr>
 </thead>
 <tbody>
@@ -535,54 +495,67 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td rowspan="7">gnu</td>
     <td>x86_64</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>i686</td>
+    <td>✓</td>
     <td>✓</td>
   </tr>
   <tr>
     <td>aarch64</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>armv7l</td>
+    <td>✓</td>
     <td>✓</td>
   </tr>
   <tr>
     <td>riscv64</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>ppc64le</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>s390x</td>
+    <td>✓</td>
     <td>✓</td>
   </tr>
   <tr>
     <td rowspan="6">musl</td>
     <td>x86_64</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>i386</td>
+    <td>✓</td>
     <td>✓</td>
   </tr>
   <tr>
     <td>aarch64</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>riscv64</td>
+    <td>✓</td>
     <td>✓</td>
   </tr>
   <tr>
     <td>ppc64le</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>s390x</td>
+    <td>✓</td>
     <td>✓</td>
   </tr>
   <tr>
@@ -590,10 +563,12 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>darwin</td>
     <td>arm64</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>darwin</td>
     <td>x86_64</td>
+    <td>✓</td>
     <td>✓</td>
   </tr>
   <tr>
@@ -601,22 +576,26 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>13</td>
     <td>x86_64</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>14</td>
     <td>x86_64</td>
     <td>✓</td>
+    <td></td>
   </tr>
   <tr>
     <td rowspan="1">NetBSD</td>
     <td>9</td>
     <td>x86_64</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td rowspan="1">OpenBSD</td>
     <td>7</td>
     <td>x86_64</td>
+    <td>✓</td>
     <td>✓</td>
   </tr>
 </tbody>
@@ -628,13 +607,15 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
 <thead>
   <tr>
     <td></td><td></td><td><b>NIF Version →</b></td>
-    <td>2.16</td>
     <td>2.15</td>
+    <td>2.16</td>
+    <td>2.16</td>
   </tr>
   <tr>
     <td><b>OS</b></td><td><b>ABI</b></td><td><b>Arch \ OTP →</b></td>
-    <td>24.3-24.3.4.17</td>
     <td>24.0-24.2.2</td>
+    <td>24.3-24.3.4.16</td>
+    <td>24.3.4.17</td>
   </tr>
 </thead>
 <tbody>
@@ -644,9 +625,11 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>x86_64</td>
     <td>✓</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>i686</td>
+    <td>✓</td>
     <td>✓</td>
     <td>✓</td>
   </tr>
@@ -654,9 +637,11 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>aarch64</td>
     <td>✓</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>armv7l</td>
+    <td></td>
     <td></td>
     <td></td>
   </tr>
@@ -664,14 +649,17 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>riscv64</td>
     <td>✓</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>ppc64le</td>
     <td>✓</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>s390x</td>
+    <td>✓</td>
     <td>✓</td>
     <td>✓</td>
   </tr>
@@ -680,9 +668,11 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>x86_64</td>
     <td>✓</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>i386</td>
+    <td>✓</td>
     <td>✓</td>
     <td>✓</td>
   </tr>
@@ -690,14 +680,17 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>aarch64</td>
     <td>✓</td>
     <td>✓</td>
-  </tr>
-  <tr>
-    <td>riscv64</td>
-    <td></td>
     <td>✓</td>
   </tr>
   <tr>
+    <td>riscv64</td>
+    <td>✓</td>
+    <td>✓</td>
+    <td></td>
+  </tr>
+  <tr>
     <td>ppc64le</td>
+    <td>✓</td>
     <td>✓</td>
     <td>✓</td>
   </tr>
@@ -705,17 +698,20 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>s390x</td>
     <td>✓</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td rowspan="2">macOS</td>
     <td>darwin</td>
     <td>arm64</td>
-    <td>✓</td>
     <td></td>
+    <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>darwin</td>
     <td>x86_64</td>
+    <td>✓</td>
     <td>✓</td>
     <td>✓</td>
   </tr>
@@ -725,10 +721,12 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>x86_64</td>
     <td>✓</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>14</td>
     <td>x86_64</td>
+    <td>✓</td>
     <td>✓</td>
     <td>✓</td>
   </tr>
@@ -738,11 +736,13 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>x86_64</td>
     <td>✓</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td rowspan="1">OpenBSD</td>
     <td>7</td>
     <td>x86_64</td>
+    <td>✓</td>
     <td>✓</td>
     <td>✓</td>
   </tr>
@@ -756,10 +756,12 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
   <tr>
     <td></td><td></td><td><b>NIF Version →</b></td>
     <td>2.15</td>
+    <td>2.15</td>
   </tr>
   <tr>
     <td><b>OS</b></td><td><b>ABI</b></td><td><b>Arch \ OTP →</b></td>
-    <td>23.3.4.19-23.3.4.20</td>
+    <td>23.3.4.19</td>
+    <td>23.3.4.20</td>
   </tr>
 </thead>
 <tbody>
@@ -768,54 +770,67 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td rowspan="7">gnu</td>
     <td>x86_64</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>i686</td>
+    <td>✓</td>
     <td>✓</td>
   </tr>
   <tr>
     <td>aarch64</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>armv7l</td>
+    <td></td>
     <td></td>
   </tr>
   <tr>
     <td>riscv64</td>
     <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>ppc64le</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>s390x</td>
+    <td>✓</td>
     <td>✓</td>
   </tr>
   <tr>
     <td rowspan="6">musl</td>
     <td>x86_64</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>i386</td>
+    <td>✓</td>
     <td>✓</td>
   </tr>
   <tr>
     <td>aarch64</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>riscv64</td>
+    <td></td>
     <td></td>
   </tr>
   <tr>
     <td>ppc64le</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>s390x</td>
+    <td>✓</td>
     <td>✓</td>
   </tr>
   <tr>
@@ -823,10 +838,12 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>darwin</td>
     <td>arm64</td>
     <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>darwin</td>
     <td>x86_64</td>
+    <td>✓</td>
     <td>✓</td>
   </tr>
   <tr>
@@ -834,10 +851,12 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>13</td>
     <td>x86_64</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td>14</td>
     <td>x86_64</td>
+    <td>✓</td>
     <td>✓</td>
   </tr>
   <tr>
@@ -845,16 +864,17 @@ Precompiled Erlang/OTP grouped by major version — ✓ marks the platforms that
     <td>9</td>
     <td>x86_64</td>
     <td>✓</td>
+    <td>✓</td>
   </tr>
   <tr>
     <td rowspan="1">OpenBSD</td>
     <td>7</td>
     <td>x86_64</td>
+    <td></td>
     <td>✓</td>
   </tr>
 </tbody>
 </table>
-
 
 <footer>
   

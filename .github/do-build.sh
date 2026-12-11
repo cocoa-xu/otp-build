@@ -73,6 +73,41 @@ export CFLAGS="-std=gnu17 -O2 -g${CFLAGS:+ $CFLAGS}"
 tar -xzf "otp_src_${OTP_VERSION}.tar.gz" -C "otp_src_${OTP_VERSION}" --strip-components=1
 cd "otp_src_${OTP_VERSION}"
 
+# musl 1.2.6 (in alpine:edge) rejects sigaltstack() below sysconf(_SC_MINSIGSTKSZ),
+# which exceeds musl's static SIGSTKSZ (2048) on x86_64 CPUs with AVX-512/AMX.
+# Upstream OTP fixed this in 29.1 / 28.5.0.7 / 27.3.4.18 (fc35c2496c); apply the
+# same sizing to older OTP source trees when building for musl so they build and
+# run on modern musl / CPUs.
+case $TARGET in
+  *-linux-musl )
+    SIGSTACK_C="erts/emulator/sys/unix/sys_signal_stack.c"
+    if [ -f "${SIGSTACK_C}" ] && ! grep -q "_SC_MINSIGSTKSZ" "${SIGSTACK_C}"; then
+      perl -0777 -i -pe '
+        s{#include <stdlib\.h>}{#include <stdlib.h>\n#include <unistd.h>};
+        s{static void sys_sigaltstack\(void \*ss_sp\) \{\s*stack_t ss;\s*ss\.ss_sp = ss_sp;\s*ss\.ss_flags = 0;\s*ss\.ss_size = SIGSTKSZ;\s*if \(sigaltstack\(&ss, NULL\) < 0\) \{\s*ERTS_INTERNAL_ERROR\("Failed to set alternate signal stack"\);\s*\}\s*\}\s*/\*\s*\* Set up alternate signal stack for an Erlang process scheduler thread\.\s*\*/\s*void sys_thread_init_signal_stack\(void\) \{\s*/\* This will never be freed\. \*/\s*char \*stack = malloc\(SIGSTKSZ\);\s*sys_sigaltstack\(stack\);\s*\}}{void sys_thread_init_signal_stack(void) {
+    stack_t ss;
+#if defined(_SC_MINSIGSTKSZ)
+    {
+        long min = sysconf(_SC_MINSIGSTKSZ);
+        size_t sigstksz = (size_t) SIGSTKSZ;
+        ss.ss_size = (min > 0 && (size_t) min > sigstksz) ? (size_t) min : sigstksz;
+    }
+#else
+    ss.ss_size = SIGSTKSZ;
+#endif
+    ss.ss_sp = malloc(ss.ss_size); /* Never freed */
+    ss.ss_flags = 0;
+
+    if (sigaltstack(&ss, NULL) < 0) {
+        ERTS_INTERNAL_ERROR("Failed to set alternate signal stack");
+    }
+}}s;
+      ' "${SIGSTACK_C}"
+      grep -q "_SC_MINSIGSTKSZ" "${SIGSTACK_C}"
+    fi
+    ;;
+esac
+
 if [ "${OPENSSL_VERSION}" != "nil" ]; then
   ./otp_build configure --without-javac --with-ssl="${OPENSSL_PERFIX_DIR}" --disable-dynamic-ssl-lib ${CONFIGURE_OPTIONS} ;
 else

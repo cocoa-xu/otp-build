@@ -222,7 +222,20 @@ jobs:
       - name: Pull docker image
         if: steps.build-check.outputs.build == 'true'
         run: |
-          sudo docker pull --platform="${{ matrix.job.platform }}" "${{ matrix.job.image }}"
+          IMAGE="${{ matrix.job.image }}"
+          PLATFORM="${{ matrix.job.platform }}"
+          for i in 1 2 3; do
+            if sudo docker pull --platform="${PLATFORM}" "${IMAGE}"; then
+              break
+            fi
+            if [ "${IMAGE#*/}" = "${IMAGE}" ] && \
+               sudo docker pull --platform="${PLATFORM}" "public.ecr.aws/docker/library/${IMAGE}"; then
+              sudo docker tag "public.ecr.aws/docker/library/${IMAGE}" "${IMAGE}"
+              break
+            fi
+            [ "$i" -eq 3 ] && exit 1
+            sleep $((i * 15))
+          done
 
       - name: Compile OTP
         if: steps.build-check.outputs.build == 'true'

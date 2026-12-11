@@ -169,7 +169,20 @@ jobs:
       - name: Pull docker image
         if: steps.build-check.outputs.build == 'true'
         run: |
-          sudo docker pull --platform=linux/${{ matrix.arch }} ${{ steps.build-check.outputs.image }}
+          IMAGE="${{ steps.build-check.outputs.image }}"
+          PLATFORM="linux/${{ matrix.arch }}"
+          for i in 1 2 3; do
+            if sudo docker pull --platform="${PLATFORM}" "${IMAGE}"; then
+              break
+            fi
+            if [ "${IMAGE#*/}" = "${IMAGE}" ] && \
+               sudo docker pull --platform="${PLATFORM}" "public.ecr.aws/docker/library/${IMAGE}"; then
+              sudo docker tag "public.ecr.aws/docker/library/${IMAGE}" "${IMAGE}"
+              break
+            fi
+            [ "$i" -eq 3 ] && exit 1
+            sleep $((i * 15))
+          done
 
       # Ubuntu 26.04 runners have no qemu-user-static package.
       - name: Set up QEMU
